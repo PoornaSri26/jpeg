@@ -1,0 +1,31 @@
+# Cover-grouped 5-fold CV on an ALASKA2-shaped corpus.
+#
+# The grouping is the whole protocol: a cover and its three stego versions always share a
+# fold. Selection metric is pAUC over FAR <= 5% (low false-alarm region), never accuracy.
+task: steganalysis
+
+data:
+  root: data/synthetic
+  n_covers: 300
+  image_size: 64
+  payload_bpnzac: 0.4
+  seed: 0
+
+split:
+  folds: 5
+  seed: 0
+
+model:
+  width: 24
+
+train:
+  epochs: 8
+  batch_size: 32
+  pairs_per_batch: 8          # covers per batch; each contributes cover + one stego
+  steps_per_epoch: 40
+  lr: 0.002
+  weight_decay: 0.01
+  algo_weight: 0.5            # auxiliary 4-class (cover + 3 embedders) head
+
+report:
+  far_points: [0.01, 0.02, 0.05, 0.10, 0.20]

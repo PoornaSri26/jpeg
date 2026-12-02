@@ -1,0 +1,127 @@
+{
+  "algorithm_classification_accuracy": 0.3333333432674408,
+  "by_algorithm": [
+    {
+      "algorithm": "juniward",
+      "auc": 0.5025000000000001,
+      "n": 40,
+      "n_positive": 20,
+      "pauc@5%far": 0.002051282051282046,
+      "pmd@5%far": 0.95
+    },
+    {
+      "algorithm": "mipod",
+      "auc": 0.49875,
+      "n": 40,
+      "n_positive": 20,
+      "pauc@5%far": -0.02153846153846154,
+      "pmd@5%far": 1.0
+    },
+    {
+      "algorithm": "uerd",
+      "auc": 0.5,
+      "n": 40,
+      "n_positive": 20,
+      "pauc@5%far": -0.02153846153846154,
+      "pmd@5%far": 1.0
+    }
+  ],
+  "by_qf": [
+    {
+      "auc": 0.3666666666666667,
+      "n": 38,
+      "n_positive": 18,
+      "pauc@5%far": -0.025641025641025644,
+      "pmd@5%far": 1.0,
+      "qf": 75
+    },
+    {
+      "auc": 0.7214285714285714,
+      "n": 41,
+      "n_positive": 21,
+      "pauc@5%far": 0.008547008547008546,
+      "pmd@5%far": 0.9523809523809523,
+      "qf": 90
+    },
+    {
+      "auc": 0.39404761904761904,
+      "n": 41,
+      "n_positive": 21,
+      "pauc@5%far": -0.025641025641025644,
+      "pmd@5%far": 1.0,
+      "qf": 95
+    }
+  ],
+  "caveat": "synthetic covers/stegos unless data.root points at ALASKA2; pAUC is not the challenge's wAUC -- take that weight function from Alaska-2 Revised",
+  "fold": 0,
+  "operating_points": [
+    {
+      "empirical_far": 0.05,
+      "pmd": 0.95,
+      "target_far": 0.01,
+      "threshold": 0.470867395401001
+    },
+    {
+      "empirical_far": 0.05,
+      "pmd": 0.95,
+      "target_far": 0.02,
+      "threshold": 0.47086647152900696
+    },
+    {
+      "empirical_far": 0.05,
+      "pmd": 0.95,
+      "target_far": 0.05,
+      "threshold": 0.4708637297153473
+    },
+    {
+      "empirical_far": 0.1,
+      "pmd": 0.9,
+      "target_far": 0.1,
+      "threshold": 0.47086039185523987
+    },
+    {
+      "empirical_far": 0.2,
+      "pmd": 0.8,
+      "target_far": 0.2,
+      "threshold": 0.4708543121814728
+    }
+  ],
+  "overall": {
+    "auc": 0.5004166666666667,
+    "n": 80,
+    "n_positive": 60,
+    "pauc@5%far": -0.013675213675213679,
+    "pmd@5%far": 0.9833333333333333
+  },
+  "payload_bins": [
+    {
+      "auc": NaN,
+      "n": 20,
+      "pauc@5%far": NaN,
+      "payload_hi": 0.2,
+      "payload_lo": 0.0
+    },
+    {
+      "auc": 0.5142857142857142,
+      "n": 41,
+      "pauc@5%far": -0.025641025641025644,
+      "payload_hi": 0.4,
+      "payload_lo": 0.2
+    },
+    {
+      "auc": 0.492948717948718,
+      "n": 59,
+      "pauc@5%far": -0.007232084155161081,
+      "payload_hi": 0.7,
+      "payload_lo": 0.4
+    },
+    {
+      "auc": NaN,
+      "n": 20,
+      "pauc@5%far": NaN,
+      "payload_hi": 1.0,
+      "payload_lo": 0.7
+    }
+  ],
+  "run_id": "smoke_stega"
+}

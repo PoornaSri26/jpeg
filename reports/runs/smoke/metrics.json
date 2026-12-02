@@ -1,0 +1,28 @@
+{
+  "caveat": "synthetic covers/stegos unless data.root points at ALASKA2",
+  "config": "configs/smoke.yaml",
+  "git_commit": "c6688c4",
+  "grouping": "cover_id (a cover and its stegos share a fold)",
+  "n_params": 18445,
+  "run_id": "smoke",
+  "seed": 0,
+  "split_hash": "981e7caa0e253cae578ef62ce62d4a224d6178c0",
+  "summary": {
+    "auc": {
+      "mean": 0.5006250000000001,
+      "n": 2,
+      "std": 0.00029462782549436237
+    },
+    "pauc@5%far": {
+      "mean": -0.0015384615384615398,
+      "n": 2,
+      "std": 0.017163959474955515
+    },
+    "pmd@5%far": {
+      "mean": 0.9666666666666666,
+      "n": 2,
+      "std": 0.02357022603955158
+    }
+  },
+  "wall_seconds": 4.8
+}

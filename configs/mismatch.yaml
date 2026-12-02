@@ -1,0 +1,21 @@
+# Cross-source experiment (used by `python -m src.mismatch`).
+#
+# Shifted pipeline: QF 80/88/97 instead of 75/90/95, sensor noise 0.03, stronger texture.
+# The point is not realism -- it is that the same detector must be re-measured whenever the
+# capture pipeline changes, and that adaptation must be compared against a target-trained
+# model's regret.
+task: steganalysis_mismatch
+
+source:
+  root: data/synthetic
+  qfs: [75, 90, 95]
+
+target:
+  root: data/shifted
+  qfs: [80, 88, 97]
+  sensor_noise: 0.03
+  texture_scale: 1.6
+
+adaptation:
+  method: magnitude_quantile_alignment
+  uses_labels: false          # unsupervised: only unlabeled target images

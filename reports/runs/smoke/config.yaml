@@ -1,0 +1,25 @@
+# 1-minute smoke config: proves the code paths, produces numbers that mean nothing.
+task: steganalysis
+
+data:
+  root: data/smoke
+  n_covers: 40
+  image_size: 64
+  payload_bpnzac: 0.4
+  seed: 0
+
+split:
+  folds: 2
+  seed: 0
+
+model:
+  width: 8
+
+train:
+  epochs: 1
+  batch_size: 16
+  pairs_per_batch: 6
+  steps_per_epoch: 3
+  lr: 0.003
+  weight_decay: 0.01
+  algo_weight: 0.5

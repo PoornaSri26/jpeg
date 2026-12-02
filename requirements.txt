@@ -1,0 +1,9 @@
+torch>=2.2
+numpy>=1.26
+scikit-learn>=1.4      # ROC / pAUC machinery
+PyYAML>=6.0
+# optional, for the real pipeline:
+# timm>=0.9            # ImageNet-pretrained EfficientNet-B0/B4 (beat SRNet from scratch)
+# pillow>=10.0         # JPEG I/O (decode straight to DCT with jpegio if you can)
+# jpegio>=0.2          # read quantised DCT coefficients from real JPEGs
+# wandb>=0.17
